@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "{1375a016-3548-4cc2-a6c9-290f24b5b53d}": {
+      "updates": [
+        {
+          "version": "1.27.0",
+          "update_link": "https://sap-addon.internal.cfapps.eu12-002.hana.ondemand.com/61a504687c984937a292-1.27.0.xpi"
+        }
+      ]
+    }
+  }
+}
