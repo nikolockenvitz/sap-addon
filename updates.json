@@ -5,6 +5,10 @@
         {
           "version": "1.27.0",
           "update_link": "https://sap-addon.internal.cfapps.eu12-002.hana.ondemand.com/61a504687c984937a292-1.27.0.xpi"
+        },
+        {
+          "version": "1.27.1",
+          "update_link": "https://sap-addon.internal.cfapps.eu12-002.hana.ondemand.com/61a504687c984937a292-1.27.1.xpi"
         }
       ]
     }
